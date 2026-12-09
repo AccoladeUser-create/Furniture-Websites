@@ -10,6 +10,7 @@ function dayToggle() {
     document.querySelector(".display-2").style.color = "white";
     document.querySelector(".icons").style.color = "white";
     document.querySelector(".happyIcon").style.color = "white";
+    document.querySelector(".happyIcons").style.color = "white";
     mode.setAttribute("src", "img/day-and-night.png");
     darkCheck = true;
   } else {
@@ -17,6 +18,7 @@ function dayToggle() {
     document.querySelector(".display-2").style.color = "#0f4601";
     document.querySelector(".icons").style.color = "#0f4601";
     document.querySelector(".happyIcon").style.color = "#0f4601";
+    document.querySelector(".happyIcons").style.color = "#0f4601";
     mode.setAttribute("src", "img/sun.png");
     darkCheck = false;
   }
