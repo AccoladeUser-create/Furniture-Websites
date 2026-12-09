@@ -8,11 +8,13 @@ function dayToggle() {
   if (!darkCheck) {
     document.body.classList.add("dark-mode");
     document.querySelector(".display-2").style.color = "white";
+    document.querySelector(".icons").style.color = "white";
     mode.setAttribute("src", "img/day-and-night.png");
     darkCheck = true;
   } else {
     document.body.classList.remove("dark-mode");
     document.querySelector(".display-2").style.color = "#0f4601";
+    document.querySelector(".icons").style.color = "#0f4601";
     mode.setAttribute("src", "img/sun.png");
     darkCheck = false;
   }
@@ -28,6 +30,7 @@ const signLog = document.querySelector(".signLog");
 const loginModal = document.querySelector(".loginModal");
 const modalDisplay = document.querySelector(".modalDisplay");
 const Continue = document.querySelector(".Continue");
+const emojiIcon = document.querySelector(".icons");
 
 // let showModal = false;
 

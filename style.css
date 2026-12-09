@@ -93,7 +93,7 @@ body {
 
 .icons {
   font-size: 3.5rem;
-  color: var(--text-success);
+  color: #0f4601;
 }
 
 .modal-container {
@@ -168,6 +168,7 @@ body {
   box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
   background-color: #fff;
   color: #084000;
+  padding-bottom: 1.8em;
 }
 
 .img-card {
@@ -214,7 +215,8 @@ body {
   border-radius: 1rem;
 }
 
-.copyright {
+.main-container {
+  text-align-last: center;
   font-size: 1.6rem;
 }
 

@@ -197,3 +197,62 @@
     font-size: 1.43rem;
   }
 }
+
+@media (max-width: 393px) {
+  .container-sm {
+    flex-direction: column;
+  }
+
+  .hero-img {
+    width: 600px;
+  }
+
+  .togIcon img {
+    width: 30px;
+    right: 30px;
+  }
+
+  .modalDisplay {
+    width: 32em;
+    height: 30em;
+    padding: 7em 3.75em;
+  }
+
+  .login {
+    width: 32em;
+    text-align-last: center;
+  }
+
+  .main-container {
+    text-align-last: center;
+  }
+
+  .modai-sub-text {
+    text-align: center;
+  }
+
+  .display-3 {
+    text-align: center;
+    line-height: 1;
+  }
+
+  .details {
+    flex-direction: column;
+    text-align: center;
+  }
+  .customer-img {
+    margin: 0;
+    margin-bottom: 10px;
+    width: 40em;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+    text-align: start;
+  }
+
+  .detalis-text {
+    padding: 0;
+    margin-top: 0.8em;
+  }
+}
