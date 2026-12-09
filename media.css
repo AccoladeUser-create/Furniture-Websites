@@ -198,7 +198,7 @@
   }
 }
 
-@media (max-width: 393px) {
+@media (max-width: 420px) {
   .container-sm {
     flex-direction: column;
   }
